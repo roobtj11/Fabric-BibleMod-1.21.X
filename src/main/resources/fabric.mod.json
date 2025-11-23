@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "bible-mod",
+	"version": "${version}",
+	"name": "Bible Mod",
+	"description": "Adds the Bible to Minecraft",
+	"authors": [
+		"Tyler Roob"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/bible-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tyler.biblemod.BibleMod"
+		],
+		"fabric-datagen": [
+			"net.tyler.biblemod.BibleModDataGenerator"
+		],
+        "client": [
+          "net.tyler.biblemod.BibleModClient"
+        ]
+	},
+	"mixins": [
+		"bible-mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
